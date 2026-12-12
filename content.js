@@ -8,7 +8,7 @@ const SITE = {
     tagline: "Business Analyst. I connect business problems to technology.",
     about: "I started in mechanical engineering, did an MBA in Finance & Business Analytics, worked in banking, and now work as a Business Analyst at TCS. This site is where I share my work, projects, books and thinking.",
     links: [
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/your-profile" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/naveenc-acharya" },
       { label: "GitHub", url: "https://github.com/your-username" }
     ]
   },
