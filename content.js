@@ -6,7 +6,7 @@ window.PORTFOLIO = {
   profile: {
     name: "Naveen C",
     linkedinUrl: "https://www.linkedin.com/in/naveenc-acharya",
-    email: "https://www.linkedin.com/in/naveenc-acharya"
+    email: "naveen.chandrashekhar1997@gmail.com"
   },
 
   entries: [
