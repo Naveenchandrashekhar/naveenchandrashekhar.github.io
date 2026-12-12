@@ -4,7 +4,7 @@
 
 const SITE = {
   profile: {
-    name: "Navin",
+    name: "Naveen C",
     tagline: "Business Analyst. I connect business problems to technology.",
     about: "I started in mechanical engineering, did an MBA in Finance & Business Analytics, worked in banking, and now work as a Business Analyst at TCS. This site is where I share my work, projects, books and thinking.",
     links: [
