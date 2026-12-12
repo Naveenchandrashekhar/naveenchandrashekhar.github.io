@@ -1,53 +1,54 @@
-// THIS IS THE ONLY FILE YOU EDIT TO UPDATE YOUR SITE.
-// To add something: copy one block inside "entries", paste it at the top, change the text.
-// Keep the commas and quotes exactly as they are.
-
-const SITE = {
+/*
+  Edit this file to update your portfolio entries and contact links.
+  Leave linkedinUrl or email blank until you have the exact public URL/address.
+*/
+window.PORTFOLIO = {
   profile: {
     name: "Naveen C",
-    tagline: "Business Analyst. I connect business problems to technology.",
-    about: "I started in mechanical engineering, did an MBA in Finance & Business Analytics, worked in banking, and now work as a Business Analyst at TCS. This site is where I share my work, projects, books and thinking.",
-    links: [
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/naveenc-acharya" }
-    ]
+    linkedinUrl: "",
+    email: ""
   },
-
-  // Add a new type here if you need one (it becomes a filter button).
-  types: ["Work", "Project", "Book", "Thought", "Learning"],
 
   entries: [
     {
-      type: "Work",
+      id: "pepsico-vsm",
+      category: "Work",
+      status: "Current role",
       title: "Making critical supply chain processes visible",
       meta: "TCS · PepsiCo · Business Analyst",
-      status: "Current role",
-      body: "I work on value stream monitoring for a global supply chain: giving business and support teams a clear view of whether key business transactions are flowing as expected. My part is the business side: working with stakeholders on what matters, agreeing the KPIs, and helping teams adopt it.",
-      tags: ["Business analysis", "KPIs", "Stakeholders"]
+      description: "Working on Value Stream Monitoring for PepsiCo, connecting business transactions with application and infrastructure monitoring to improve visibility into critical supply chain processes. Focus areas include business process mapping, KPI identification, stakeholder alignment and cross-application dependencies.",
+      tags: ["Business analysis", "Value stream monitoring", "KPIs", "Stakeholders"],
+      details: [
+        "The work centres on understanding how key business transactions move across applications and how that activity can be connected to technical telemetry.",
+        "My focus is the business-analysis side: understanding process milestones, identifying relevant business indicators, working with stakeholders and documenting how the process and supporting applications fit together.",
+        "Professional description intentionally stays at a high level and excludes confidential client information."
+      ]
     },
     {
-      type: "Work",
+      id: "automation-benefits",
+      category: "Work",
       title: "Benefits tracking for an automation program",
       meta: "TCS · AIOps / automation program",
-      status: "",
-      body: "Helped define KPIs and created a template so stakeholders can understand and track the benefits of the program.",
-      tags: ["BRM", "KPIs", "Stakeholder communication"]
+      description: "Worked with stakeholders to define benefit-tracking KPIs and develop a structured reporting template to monitor and communicate the value delivered through automation initiatives.",
+      tags: ["Benefits realization", "KPIs", "Stakeholder communication"],
+      details: [
+        "The work focused on creating a consistent way to describe, capture and communicate the benefits associated with automation initiatives.",
+        "The template was intended to help stakeholders review benefits using a common structure."
+      ]
     },
     {
-      type: "Project",
+      id: "olist-analysis",
+      category: "Project",
+      status: "In progress",
       title: "E-commerce Sales & Customer Analysis",
       meta: "End-to-end SQL project · Olist dataset · MySQL",
-      status: "In progress",
-      body: "A real-world BA engagement, from business case to recommendations. Done so far: business case, 12 KPIs, ER diagram, data profiling, database build and the sales and product analysis. Next: customer behaviour, business report and a Power BI dashboard.",
-      tags: ["MySQL", "KPI design", "Data modelling"],
-      links: [] // e.g. [{ label: "View on GitHub", url: "https://github.com/..." }]
-    },
-    {
-      type: "Book",
-      title: "Benefits Realization Management (replace with the book title)",
-      meta: "Book",
-      status: "",
-      body: "Add your key takeaways here, and where you applied them at work.",
-      tags: ["BRM"]
+      description: "An end-to-end business analytics case study using the Olist e-commerce dataset. The project covers business requirement definition, KPI design, data profiling, relational data modelling and SQL-based sales and product analysis, with customer analytics and Power BI reporting planned as the next stages.",
+      tags: ["MySQL", "KPI design", "Data modelling", "Business analysis"],
+      details: [
+        "Business focus areas include merchant performance, sales and product performance, customer behaviour, payment patterns, and delivery and customer experience.",
+        "Completed so far: business case definition, KPI design, ER diagram, data profiling, database build, and initial sales and product analysis.",
+        "Next steps: customer analysis, business reporting and a Power BI dashboard."
+      ]
     }
   ]
 };

@@ -1,63 +1,89 @@
-// Renders the page from content.js. You normally never need to edit this file.
-const el = (tag, cls, text) => {
-  const e = document.createElement(tag);
-  if (cls) e.className = cls;
-  if (text != null) e.textContent = text;
-  return e;
-};
-let filter = "All";
+(() => {
+  "use strict";
 
-function card(e) {
-  const c = el("div", "card");
-  const top = el("div", "top");
-  top.append(el("span", "type", e.type));
-  if (e.status) top.append(el("span", "status", e.status));
-  c.append(top, el("h3", null, e.title));
-  if (e.meta) c.append(el("div", "meta", e.meta));
-  if (e.body) c.append(el("p", "body", e.body));
-  if (e.tags && e.tags.length) {
-    const t = el("div", "tags");
-    e.tags.forEach(x => t.append(el("span", "tag", x)));
-    c.append(t);
+  const data = window.PORTFOLIO || { profile: {}, entries: [] };
+  const entriesRoot = document.getElementById("entries");
+  const filtersRoot = document.getElementById("filters");
+  const emptyState = document.getElementById("empty-state");
+  const yearNode = document.getElementById("year");
+  const contactRoot = document.getElementById("contact-links");
+
+  if (yearNode) yearNode.textContent = new Date().getFullYear();
+
+  function escapeHTML(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    })[char]);
   }
-  if (e.links && e.links.length) {
-    const l = el("div", "links");
-    e.links.forEach(x => {
-      const a = el("a", null, x.label);
-      a.href = x.url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      l.append(a);
+
+  function renderDetails(details) {
+    if (!details || !details.length) return "";
+    return `
+      <details class="entry-details">
+        <summary>More about this ${"entry"}</summary>
+        <div class="entry-details-content">
+          ${details.map((paragraph, index) => index === 0
+            ? `<p>${escapeHTML(paragraph)}</p>`
+            : `<p>${escapeHTML(paragraph)}</p>`).join("")}
+        </div>
+      </details>`;
+  }
+
+  function renderCard(entry) {
+    const tags = (entry.tags || []).map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("");
+    return `
+      <article class="entry-card">
+        <div class="entry-topline">
+          <span class="entry-category">${escapeHTML(entry.category)}</span>
+          ${entry.status ? `<span class="entry-status">${escapeHTML(entry.status)}</span>` : ""}
+        </div>
+        <h3>${escapeHTML(entry.title)}</h3>
+        ${entry.meta ? `<p class="entry-meta">${escapeHTML(entry.meta)}</p>` : ""}
+        <p class="entry-description">${escapeHTML(entry.description)}</p>
+        ${tags ? `<div class="tag-list" aria-label="Topics">${tags}</div>` : ""}
+        ${renderDetails(entry.details)}
+      </article>`;
+  }
+
+  function showFilter(category) {
+    const visible = category === "All"
+      ? data.entries
+      : data.entries.filter(entry => entry.category === category);
+
+    entriesRoot.innerHTML = visible.map(renderCard).join("");
+    emptyState.hidden = visible.length > 0;
+  }
+
+  filtersRoot?.addEventListener("click", event => {
+    const button = event.target.closest("button[data-filter]");
+    if (!button) return;
+
+    filtersRoot.querySelectorAll(".filter-chip").forEach(chip => {
+      const active = chip === button;
+      chip.classList.toggle("is-active", active);
+      chip.setAttribute("aria-pressed", String(active));
     });
-    c.append(l);
-  }
-  return c;
-}
+    showFilter(button.dataset.filter);
+  });
 
-function render() {
-  document.getElementById("name").textContent = SITE.profile.name;
-  document.getElementById("tag").textContent = SITE.profile.tagline;
-  document.getElementById("about").textContent = SITE.profile.about;
-  const tabs = document.getElementById("tabs");
-  tabs.textContent = "";
-  ["All", ...SITE.types].forEach(t => {
-    const b = el("button", "tab" + (t === filter ? " on" : ""), t);
-    b.onclick = () => { filter = t; render(); };
-    tabs.append(b);
-  });
-  const list = document.getElementById("list");
-  list.textContent = "";
-  SITE.entries
-    .filter(e => filter === "All" || e.type === filter)
-    .forEach(e => list.append(card(e)));
-  const foot = document.getElementById("foot");
-  foot.textContent = "";
-  (SITE.profile.links || []).forEach(x => {
-    const a = el("a", null, x.label);
-    a.href = x.url;
-    a.target = "_blank";
-    a.rel = "noopener";
-    foot.append(a, document.createTextNode("   "));
-  });
-}
-render();
+  function addContactLink(label, href, external = true) {
+    if (!href) return;
+    const link = document.createElement("a");
+    link.href = href;
+    link.textContent = label;
+    if (external) {
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    }
+    const arrow = document.createElement("span");
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.textContent = " ↗";
+    link.appendChild(arrow);
+    contactRoot.appendChild(link);
+  }
+
+  if (data.profile?.linkedinUrl) addContactLink("LinkedIn", data.profile.linkedinUrl);
+  if (data.profile?.email) addContactLink("Email", `mailto:${data.profile.email}`, false);
+
+  showFilter("All");
+})();
