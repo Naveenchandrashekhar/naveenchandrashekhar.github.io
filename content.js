@@ -16,8 +16,10 @@ window.PORTFOLIO = {
       status: "Current role",
       title: "Value Stream Monitoring",
       meta: "TCS / PEPSICO · Business Analysis",
-      description: ["Working on Value Stream Monitoring (VSM) for PepsiCo, connecting business transactions with application and infrastructure monitoring to improve visibility into critical supply chain processes.",
-      "My focus areas include business process understanding, KPI identification, stakeholder alignment and cross-application dependencies."],
+      description: [
+        "Working on Value Stream Monitoring (VSM) for PepsiCo, connecting business transactions with application and infrastructure monitoring to improve visibility into critical supply chain processes.",
+        "My focus areas include business process understanding, KPI identification, stakeholder alignment and cross-application dependencies."
+      ],
       tags: ["Business analysis", "Value stream monitoring", "KPIs", "Stakeholders","Unified Observability","Enterprise Technology"],
       details: [
         "The initiative brings together Value Stream Mapping and Unified Observability to connect business activity with underlying IT telemetry. The objective is to gain better visibility into business impact, identify anomalies proactively and support faster issue investigation.",
