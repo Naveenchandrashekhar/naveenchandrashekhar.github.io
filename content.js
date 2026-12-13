@@ -12,16 +12,18 @@ window.PORTFOLIO = {
   entries: [
     {
       id: "pepsico-vsm",
-      category: "Work",
+      category: "WORK · TCS / PEPSICO",
       status: "Current role",
-      title: "Making critical supply chain processes visible",
-      meta: "TCS · PepsiCo · Business Analyst",
-      description: "Working on Value Stream Monitoring for PepsiCo, connecting business transactions with application and infrastructure monitoring to improve visibility into critical supply chain processes. Focus areas include business process mapping, KPI identification, stakeholder alignment and cross-application dependencies.",
+      title: "Value Stream Monitoring",
+      meta: "Business Analysis · Unified Observability · Enterprise Technology",
+      description: "Working on Value Stream Monitoring (VSM) for PepsiCo, connecting business transactions with application and infrastructure monitoring to improve visibility into critical supply chain processes.",
+      "My focus areas include business process understanding, KPI identification, stakeholder alignment and cross-application dependencies.",
       tags: ["Business analysis", "Value stream monitoring", "KPIs", "Stakeholders"],
       details: [
-        "The work centres on understanding how key business transactions move across applications and how that activity can be connected to technical telemetry.",
-        "My focus is the business-analysis side: understanding process milestones, identifying relevant business indicators, working with stakeholders and documenting how the process and supporting applications fit together.",
-        "Professional description intentionally stays at a high level and excludes confidential client information."
+        "The initiative brings together Value Stream Mapping and Unified Observability to connect business activity with underlying IT telemetry. The objective is to gain better visibility into business impact, identify anomalies proactively and support faster issue investigation.",
+        "My role as a Business Analyst involves understanding business processes, identifying relevant milestones and indicators, and working with stakeholders across applications to establish a common understanding of how the process operates.",
+        "A key part of the work is aligning different stakeholder perspectives, clarifying transaction definitions and dependencies, and helping establish how monitoring alerts are consumed and escalated.",
+        "This experience has strengthened my understanding of how business processes, people and technology come together in large enterprise environments."
       ]
     },
     {
