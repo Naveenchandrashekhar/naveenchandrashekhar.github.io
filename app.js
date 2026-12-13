@@ -39,7 +39,9 @@
         </div>
         <h3>${escapeHTML(entry.title)}</h3>
         ${entry.meta ? `<p class="entry-meta">${escapeHTML(entry.meta)}</p>` : ""}
-        <p class="entry-description">${escapeHTML(entry.description)}</p>
+        ${Array.isArray(entry.description)
+        ? entry.description.map(paragraph => `<p class="entry-description">${escapeHTML(paragraph)}</p>`).join("")
+        : `<p class="entry-description">${escapeHTML(entry.description)}</p>`}
         ${tags ? `<div class="tag-list" aria-label="Topics">${tags}</div>` : ""}
         ${renderDetails(entry.details)}
       </article>`;
