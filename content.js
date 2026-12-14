@@ -12,7 +12,7 @@ window.PORTFOLIO = {
   entries: [
     {
       id: "pepsico-vsm",
-      category: "WORK",
+      category: "Work",
       status: "Current role",
       title: "Value Stream Monitoring",
       meta: "TCS / PEPSICO · Business Analysis",
