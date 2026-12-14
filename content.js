@@ -28,6 +28,32 @@ window.PORTFOLIO = {
         "This experience has strengthened my understanding of how business processes, people and technology come together in large enterprise environments."
       ]
     },
+    
+{
+  category: "Book",
+  title: "The Phoenix Project",
+  meta: "Gene Kim · Kevin Behr · George Spafford",
+  description: [
+    "The Phoenix Project explores how an IT organisation can move away from constant firefighting and build a more efficient, predictable way of working.",
+    "What stood out to me most was the idea that improving a process is not about making every team work faster. It is about understanding how work flows through the system and addressing the constraints that limit the entire process."
+  ],
+  tags: [
+    "DevOps",
+    "Theory of Constraints",
+    "Process Improvement",
+    "IT Operations",
+    "Continuous Learning"
+  ],
+  details: [
+    "The story follows Bill Palmer, who takes charge of IT Operations at Parts Unlimited while the organisation struggles with operational issues and a delayed, business-critical project called Phoenix. As he navigates these challenges, he begins to recognise how much IT operations have in common with manufacturing. Both depend on the flow of work, effective coordination, and the ability to identify and resolve bottlenecks.",
+    "One of my key takeaways was the importance of operational discipline. Knowledge articles help preserve and transfer knowledge instead of repeatedly depending on a few critical resources. Managing service requests helps teams understand and control their workload, while categorising change requests allows routine changes to move forward without unnecessary effort. The idea of documenting changes through job cards also reminded me of the discipline followed in manufacturing operations.",
+    "The book introduces the Three Ways: Flow, Feedback and Continual Learning. These principles emphasise improving the flow of work through smaller batches, ensuring defects are not passed downstream, creating fast feedback loops, and building a culture of continuous learning.",
+    "However, the concept that made the strongest impression on me was the Theory of Constraints. Improving activities around a bottleneck does not necessarily improve the performance of the overall system. The focus should be on identifying the constraint, making the best possible use of it, aligning other activities around it, increasing its capacity, and then identifying the next constraint. It is a useful way to think about prioritisation and process improvement.",
+    "I also came across concepts such as the 4Ms — Man, Machine, Method and Measurement — and Takt Time, which connects the pace of operations with customer demand.",
+    "My biggest takeaway: Optimising individual teams does not automatically optimise the organisation. Real improvement comes from understanding the system as a whole, identifying what limits it, and improving the flow of work."
+  ]
+},
+
     {
       id: "automation-benefits",
       category: "Work",
