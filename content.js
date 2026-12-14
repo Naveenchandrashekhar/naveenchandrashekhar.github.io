@@ -28,32 +28,6 @@ window.PORTFOLIO = {
         "This experience has strengthened my understanding of how business processes, people and technology come together in large enterprise environments."
       ]
     },
-    
-    {
-      id: "the-phoenix-project",
-      category: "Book",
-      title: "The Phoenix Project",
-      meta: "Gene Kim · Kevin Behr · George Spafford",
-      description: [
-        "The Phoenix Project explores how an IT organisation can move away from constant firefighting and build a more efficient, predictable way of working.",
-        "What stood out to me most was the idea that improving a process is not about making every team work faster. It is about understanding how work flows through the system and addressing the constraints that limit the entire process."
-      ],
-      tags: [
-        "DevOps",
-        "Theory of Constraints",
-        "Process Improvement",
-        "IT Operations",
-        "Continuous Learning"
-      ],
-      details: [
-        "The story follows Bill Palmer, who takes charge of IT Operations at Parts Unlimited while the organisation struggles with operational issues and a delayed, business-critical project called Phoenix. As he navigates these challenges, he begins to recognise how much IT operations have in common with manufacturing. Both depend on the flow of work, effective coordination, and the ability to identify and resolve bottlenecks.",
-        "One of my key takeaways was the importance of operational discipline. Knowledge articles help preserve and transfer knowledge instead of repeatedly depending on a few critical resources. Managing service requests helps teams understand and control their workload, while categorising change requests allows routine changes to move forward without unnecessary effort. The idea of documenting changes through job cards also reminded me of the discipline followed in manufacturing operations.",
-        "The book introduces the Three Ways: Flow, Feedback and Continual Learning. These principles emphasise improving the flow of work through smaller batches, ensuring defects are not passed downstream, creating fast feedback loops, and building a culture of continuous learning.",
-        "However, the concept that made the strongest impression on me was the Theory of Constraints. Improving activities around a bottleneck does not necessarily improve the performance of the overall system. The focus should be on identifying the constraint, making the best possible use of it, aligning other activities around it, increasing its capacity, and then identifying the next constraint. It is a useful way to think about prioritisation and process improvement.",
-        "I also came across concepts such as the 4Ms — Man, Machine, Method and Measurement — and Takt Time, which connects the pace of operations with customer demand.",
-        "My biggest takeaway: Optimising individual teams does not automatically optimise the organisation. Real improvement comes from understanding the system as a whole, identifying what limits it, and improving the flow of work."
-      ]
-    },
 
     {
       id: "automation-benefits",
@@ -80,6 +54,61 @@ window.PORTFOLIO = {
         "Completed so far: business case definition, KPI design, ER diagram, data profiling, database build, and initial sales and product analysis.",
         "Next steps: customer analysis, business reporting and a Power BI dashboard."
       ]
+    },
+    
+    
+    {
+      id: "the-phoenix-project",
+      category: "Book",
+      title: "The Phoenix Project",
+      meta: "Gene Kim · Kevin Behr · George Spafford",
+      description: [
+        "The Phoenix Project explores how an IT organisation can move away from constant firefighting and build a more efficient, predictable way of working.",
+        "What stood out to me most was the idea that improving a process is not about making every team work faster. It is about understanding how work flows through the system and addressing the constraints that limit the entire process."
+      ],
+      tags: [
+        "DevOps",
+        "Theory of Constraints",
+        "Process Improvement",
+        "IT Operations",
+        "Continuous Learning"
+      ],
+      details: [
+        "The story follows Bill Palmer, who takes charge of IT Operations at Parts Unlimited while the organisation struggles with operational issues and a delayed, business-critical project called Phoenix. As he navigates these challenges, he begins to recognise how much IT operations have in common with manufacturing. Both depend on the flow of work, effective coordination, and the ability to identify and resolve bottlenecks.",
+        "One of my key takeaways was the importance of operational discipline. Knowledge articles help preserve and transfer knowledge instead of repeatedly depending on a few critical resources. Managing service requests helps teams understand and control their workload, while categorising change requests allows routine changes to move forward without unnecessary effort. The idea of documenting changes through job cards also reminded me of the discipline followed in manufacturing operations.",
+        "The book introduces the Three Ways: Flow, Feedback and Continual Learning. These principles emphasise improving the flow of work through smaller batches, ensuring defects are not passed downstream, creating fast feedback loops, and building a culture of continuous learning.",
+        "However, the concept that made the strongest impression on me was the Theory of Constraints. Improving activities around a bottleneck does not necessarily improve the performance of the overall system. The focus should be on identifying the constraint, making the best possible use of it, aligning other activities around it, increasing its capacity, and then identifying the next constraint. It is a useful way to think about prioritisation and process improvement.",
+        "I also came across concepts such as the 4Ms — Man, Machine, Method and Measurement — and Takt Time, which connects the pace of operations with customer demand.",
+        "My biggest takeaway: Optimising individual teams does not automatically optimise the organisation. Real improvement comes from understanding the system as a whole, identifying what limits it, and improving the flow of work."
+      ]
+    },
+  
+    {
+      id: "beyond-ticket-metrics",
+      category: "Work",
+      title: "Beyond Ticket Metrics: Understanding IT Service Performance",
+      meta: "Application Management Services · Service Performance",
+    
+      description: [
+        "Reviewed and consolidated Critical Service Levels (CSLs) and Key Performance Indicators (KPIs) for an enterprise Application Management Services engagement.",
+        "The exercise involved bringing service measures, definitions, calculation methods, target expectations and recommended practices into a structured reference for easier understanding and access."
+      ],
+    
+      tags: [
+        "Business Analysis",
+        "IT Service Management",
+        "Service Performance",
+        "Application Management Services"
+      ],
+    
+      details: [
+        "This exercise gave me an opportunity to understand how enterprise AMS engagements define and evaluate service-provider performance.",
+        "Beyond traditional measures such as incident response and resolution times, the framework covers several dimensions of service delivery, including quality, application availability, security and resilience, automation and innovation, compliance, governance and customer satisfaction.",
+        "What I found particularly interesting was the broader perspective on service performance. The focus is not limited to how many tickets a team closes or how quickly it responds, but also includes the effectiveness of resolutions, prevention of recurring issues, service reliability and continuous improvement.",
+        "My involvement was focused on reviewing and structuring the reference material, rather than tracking or evaluating actual service performance.",
+        "It helped me understand how contractual service commitments translate into measurable expectations for IT service delivery."
+      ]
     }
+
   ]
 };
