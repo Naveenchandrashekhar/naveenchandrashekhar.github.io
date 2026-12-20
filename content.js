@@ -108,7 +108,33 @@ window.PORTFOLIO = {
         "My involvement was focused on reviewing and structuring the reference material, rather than tracking or evaluating actual service performance.",
         "It helped me understand how contractual service commitments translate into measurable expectations for IT service delivery."
       ]
-    }
-
+    },    
+  {
+    id: "business-benefit-realization-management",
+    category: "Work",
+    title: "From IT Activities to Business Value: A BRM Framework",
+    meta: "Business Analysis · Application Management Services",
+  
+    description: [
+      "Developed a proposed Business Benefit Realization Management (BRM) framework for an enterprise Application Management Services engagement, focusing on how service delivery activities can be connected to measurable business benefits.",
+      "The framework brought together benefit identification, delivery enablers, performance indicators, ownership, benefit tracking and governance into a structured approach for leadership review."
+    ],
+  
+    tags: [
+      "Business Analysis",
+      "Benefit Realization Management",
+      "IT Service Management",
+      "Value Measurement"
+    ],
+  
+    details: [
+      "The exercise began with a fundamental question: beyond the tickets resolved, changes delivered and incidents prevented, what measurable value does the customer actually receive from the service?",
+      "The proposed approach starts by identifying project objectives and the benefits expected from the engagement, such as cost savings, improved service reliability and operational efficiency. It then connects these benefits to the delivery enablers that can help achieve them, including shift-left initiatives, automation, self-healing and triaging, problem and change management, proactive monitoring and observability.",
+      "For each benefit and its associated enablers, I structured the use of leading and lagging indicators. Leading indicators help assess whether activities are progressing in the intended direction, while lagging indicators measure the outcomes achieved. Together, they form a benefit map connecting activities to their intended business value.",
+      "The framework also proposed clear benefit and enabler ownership, defined review and reporting frequencies, and a benefit dashboard to capture metrics, calculation methods, baselines, targets, current status and trends. Benefit profiles would provide additional context such as data sources, measurement frequency and dependencies, supported by an appropriate governance and review cadence.",
+      "I developed this approach into a BRM implementation document and shared it with leadership for consideration. The framework was a proposal; its implementation and actual benefit measurement were not part of this exercise.",
+      "My biggest takeaway was that successful IT service delivery should not be measured only by the volume of work completed. It should also be understood through the outcomes that work creates and the business value those outcomes deliver."
+    ]
+  }
   ]
 };
