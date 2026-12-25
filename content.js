@@ -28,19 +28,6 @@ window.PORTFOLIO = {
         "This experience has strengthened my understanding of how business processes, people and technology come together in large enterprise environments."
       ]
     },
-
-    {
-      id: "automation-benefits",
-      category: "Work",
-      title: "Benefits tracking for an automation program",
-      meta: "TCS · AIOps / automation program",
-      description: "Worked with stakeholders to define benefit-tracking KPIs and develop a structured reporting template to monitor and communicate the value delivered through automation initiatives.",
-      tags: ["Benefits realization", "KPIs", "Stakeholder communication"],
-      details: [
-        "The work focused on creating a consistent way to describe, capture and communicate the benefits associated with automation initiatives.",
-        "The template was intended to help stakeholders review benefits using a common structure."
-      ]
-    },
        {
       id: "olist-analysis",
       category: "Project",
