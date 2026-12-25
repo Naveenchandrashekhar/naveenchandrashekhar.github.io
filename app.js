@@ -1,3 +1,4 @@
+
 (() => {
   "use strict";
 
@@ -16,21 +17,42 @@
     })[char]);
   }
 
-  function renderDetails(details) {
-    if (!details || !details.length) return "";
+  function renderDetails(details, links) {
+    if ((!details || !details.length) && (!links || !links.length)) return "";
+
     return `
       <details class="entry-details">
-        <summary>More about this ${"entry"}</summary>
+        <summary>More about this entry</summary>
         <div class="entry-details-content">
-          ${details.map((paragraph, index) => index === 0
-            ? `<p>${escapeHTML(paragraph)}</p>`
-            : `<p>${escapeHTML(paragraph)}</p>`).join("")}
+          ${(details || []).map(paragraph =>
+            `<p>${escapeHTML(paragraph)}</p>`
+          ).join("")}
+
+          ${links && links.length ? `
+            <div class="entry-document-links">
+              <p><strong>Project documents</strong></p>
+              <ul>
+                ${links.map(link => `
+                  <li>
+                    <a href="${escapeHTML(link.url)}"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                      ${escapeHTML(link.label)} ↗
+                    </a>
+                  </li>
+                `).join("")}
+              </ul>
+            </div>
+          ` : ""}
         </div>
       </details>`;
   }
 
   function renderCard(entry) {
-    const tags = (entry.tags || []).map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("");
+    const tags = (entry.tags || [])
+      .map(tag => `<span class="tag">${escapeHTML(tag)}</span>`)
+      .join("");
+
     return `
       <article class="entry-card">
         <div class="entry-topline">
@@ -40,10 +62,12 @@
         <h3>${escapeHTML(entry.title)}</h3>
         ${entry.meta ? `<p class="entry-meta">${escapeHTML(entry.meta)}</p>` : ""}
         ${Array.isArray(entry.description)
-        ? entry.description.map(paragraph => `<p class="entry-description">${escapeHTML(paragraph)}</p>`).join("")
-        : `<p class="entry-description">${escapeHTML(entry.description)}</p>`}
+          ? entry.description.map(paragraph =>
+              `<p class="entry-description">${escapeHTML(paragraph)}</p>`
+            ).join("")
+          : `<p class="entry-description">${escapeHTML(entry.description)}</p>`}
         ${tags ? `<div class="tag-list" aria-label="Topics">${tags}</div>` : ""}
-        ${renderDetails(entry.details)}
+        ${renderDetails(entry.details, entry.links)}
       </article>`;
   }
 
