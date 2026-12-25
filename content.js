@@ -41,18 +41,52 @@ window.PORTFOLIO = {
         "The template was intended to help stakeholders review benefits using a common structure."
       ]
     },
-    {
+       {
       id: "olist-analysis",
       category: "Project",
       status: "In progress",
-      title: "E-commerce Sales & Customer Analysis",
-      meta: "End-to-end SQL project · Olist dataset · MySQL",
-      description: "An end-to-end business analytics case study using the Olist e-commerce dataset. The project covers business requirement definition, KPI design, data profiling, relational data modelling and SQL-based sales and product analysis, with customer analytics and Power BI reporting planned as the next stages.",
-      tags: ["MySQL", "KPI design", "Data modelling", "Business analysis"],
+      title: "E-commerce Business Performance & Customer Analytics",
+      meta: "Business Analytics · Olist Dataset · MySQL · Power BI",
+      description: [
+        "An end-to-end business analytics case study using the Olist Brazilian e-commerce dataset. The project translates business requirements into analytical questions and explores sales, product performance, customer behaviour, merchant performance and delivery experience.",
+        "The work covers business understanding, KPI definition, data modelling, data quality assessment and SQL-based analysis, with Power BI reporting and final recommendations in progress."
+      ],
+      tags: [
+        "Business Analysis",
+        "MySQL",
+        "SQL",
+        "Data Modelling",
+        "Data Quality",
+        "Power BI"
+      ],
       details: [
-        "Business focus areas include merchant performance, sales and product performance, customer behaviour, payment patterns, and delivery and customer experience.",
-        "Completed so far: business case definition, KPI design, ER diagram, data profiling, database build, and initial sales and product analysis.",
-        "Next steps: customer analysis, business reporting and a Power BI dashboard."
+        "Business Understanding: Defined the project scope, objectives, KPIs and 12 business questions across sales and products, customer behaviour, geography, merchant performance, payments and customer experience.",
+        "Business Process: Mapped the e-commerce order lifecycle to understand how an order moves from purchase through fulfilment and delivery.",
+        "Data Modelling: Designed a relational data model across nine tables and documented the entity relationships through an ER diagram.",
+        "Data Quality: Performed data profiling and validation, examining missing relationships, duplicate or inconsistent records and limitations in the source dataset.",
+        "SQL Analysis: Completed 12 business questions using MySQL, applying joins, CTEs, aggregations, subqueries and window functions to investigate business performance.",
+        "One example explored how product categories rank by sales value compared with order volume. Watches & Gifts ranked second in sales value but seventh in order volume, contributing 8.83% of sales value from 5.71% of orders. Its higher average order value helps explain the difference.",
+        "The analysis uses delivered orders from January 2017 to August 2018. Sales value represents merchandise item value, not Olist's revenue or profit.",
+        "The project uses a public dataset and simulated stakeholder requirements; the findings should be interpreted within the dataset's scope and limitations.",
+        "Next steps: Develop the Power BI dashboard and consolidate the findings into business insights and recommendations."
+      ],
+      links: [
+        {
+          label: "GitHub Repository",
+          url: "https://github.com/Naveenchandrashekhar/olist-ecommerce-business-analytics"
+        },
+        {
+          label: "Business Case Study (PDF)",
+          url: "https://github.com/Naveenchandrashekhar/olist-ecommerce-business-analytics/blob/main/01_Business_Understanding/Olist_Business_Case_Study.pdf"
+        },
+        {
+          label: "Database Schema & ER Diagram (PDF)",
+          url: "https://github.com/Naveenchandrashekhar/olist-ecommerce-business-analytics/blob/main/02_Data_Modeling/Olist_Database_Schema.pdf"
+        },
+        {
+          label: "SQL Analysis (PDF)",
+          url: "https://github.com/Naveenchandrashekhar/olist-ecommerce-business-analytics/blob/main/03_SQL_Analysis/Olist_Business_Questions.pdf"
+        }
       ]
     },
     
